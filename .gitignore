@@ -1,0 +1,6 @@
+*.docx
+/ML_Model/src/mlruns/
+/mlflow.db
+/ML_Model/api/artifacts/
+/.vscode/
+/.venv/
