@@ -12,23 +12,22 @@ house-price-prediction/
 |-- .gitignore
 |-- README.md
 |-- requirements.txt
-|-- mlflow.db                         # Local MLflow SQLite store
+|-- mlflow.db                         # Generated local MLflow SQLite store
 |-- ML_Model/
 |   |-- api/
 |   |   |-- main.py                   # FastAPI prediction service
 |   |   |-- model_selection.py        # Cross-validation and candidate selection
 |   |   |-- train_model.py            # Fit and save the deployment pipeline
-|   |   `-- artifacts/                # Generated model and prediction CSV outputs
+|   |   `-- artifacts/                # Generated model and prediction CSV files
 |   |-- data_set/
 |   |   |-- data_description.txt
 |   |   |-- test.csv
 |   |   `-- train.csv
 |   `-- src/
-|       |-- main.ipynb                 # Analysis, model comparison, MLflow logging
-|       `-- mlruns/                    # Older filesystem-store runs
-|-- mlflow.db                           # Current SQLite MLflow tracking store
-|-- requirements.txt
-`-- README.md
+|       |-- main.ipynb                # Analysis and model comparison
+|       `-- mlruns/                   # Generated local MLflow filesystem artifacts
+`-- dags/
+    `-- house_price_training.py       # Airflow model-selection/training DAG
 ```
 
 The current notebook and API log MLflow run metadata to `mlflow.db`. The
