@@ -23,10 +23,6 @@ house-price-prediction/
 |   |   |-- data_description.txt
 |   |   |-- test.csv
 |   |   `-- train.csv
-|   |-- api/
-|   |   |-- artifacts/                 # Generated model and evaluation outputs
-|   |   |-- main.py                    # FastAPI prediction service
-|   |   `-- train_model.py             # Fit and save the deployment pipeline
 |   `-- src/
 |       |-- main.ipynb                 # Analysis, model comparison, MLflow logging
 |       `-- mlruns/                    # Older filesystem-store runs
