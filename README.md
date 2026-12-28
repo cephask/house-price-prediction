@@ -8,12 +8,19 @@ This project involves building a machine learning model to predict house prices 
 ## File Structure
 
 ```text
-House-Price-Prediction/
+house-price-prediction/
+|-- .gitignore
+|-- README.md
+|-- requirements.txt
+|-- mlflow.db                         # Local MLflow SQLite store
 |-- ML_Model/
+|   |-- api/
+|   |   |-- main.py                   # FastAPI prediction service
+|   |   |-- model_selection.py        # Cross-validation and candidate selection
+|   |   |-- train_model.py            # Fit and save the deployment pipeline
+|   |   `-- artifacts/                # Generated model and prediction CSV outputs
 |   |-- data_set/
 |   |   |-- data_description.txt
-|   |   |-- sample_submission.csv
-|   |   |-- submission.csv
 |   |   |-- test.csv
 |   |   `-- train.csv
 |   |-- api/
