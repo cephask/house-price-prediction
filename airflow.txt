@@ -1,0 +1,8 @@
+Startup:
+
+export PATH="/home/sef/.venvs/house-price-airflow/bin:$PATH"
+export AIRFLOW_HOME="/home/sef/.airflow/house-price-prediction"
+cd /mnt/c/Users/sef/Desktop/git/ai/house-price-prediction
+export AIRFLOW__CORE__DAGS_FOLDER="$PWD/dags"
+export AIRFLOW__CORE__LOAD_EXAMPLES=False
+airflow standalone
